@@ -1,20 +1,20 @@
 from datetime import datetime
 
-now = datetime.now()
-print(now, "Ghulam Muhammad", "Master python")
+# now = datetime.now()
+# print(now, "Ghulam Muhammad", "Master python")
 
-age=30
-print("My age is "+ str(age))
-print (f"My age is {age}")
+# age=30
+# print("My age is "+ str(age))
+# print (f"My age is {age}")
 
-length=float(int("23"))
-print(length)
+# length=float(int("23"))
+# print(length)
 
-print(11/2)
-print(11//2)
-print(10%2)
+# print(11/2)
+# print(11//2)
+# print(10%2)
 
-print(4**2)
+# print(4**2)
 
 
 
@@ -65,17 +65,77 @@ print(4**2)
 # temp_fahrenheit=temp_convert
 # print(f"The temperature {temp_celsius} in fahrenheit is {temp_fahrenheit}")
 
-product_one=int(input("Enter the price of first product"))
-product_two=int(input("Enter the price of second product"))
-product_third=int(input("Enter the price of third product"))
+# product_one=int(input("Enter the price of first product"))
+# product_two=int(input("Enter the price of second product"))
+# product_third=int(input("Enter the price of third product"))
 
-total_price=product_one+product_two+product_third
+# total_price=product_one+product_two+product_third
 
-discount_percent=int(input("Enter the discount in percent"))
+# discount_percent=int(input("Enter the discount in percent"))
 
-discount_percent/=100
-discount_price=total_price*discount_percent
+# discount_percent/=100
+# discount_price=total_price*discount_percent
 
-total_price-=discount_price
-print(f"The total discount price is : {discount_price}")
-print(f"The total  price is : {total_price}")
+# total_price-=discount_price
+# print(f"The total discount price is : {discount_price}")
+# print(f"The total  price is : {total_price}")
+
+
+
+
+# enroll_students=["Ahmad","Ali","Bilal","Danyal","Usama","Ahsan","Ayan","Rayan","Hassan","Muazzam","Basit"]
+# for student in enroll_students:
+#     print(student)
+
+# #slicing
+
+# selected_students=enroll_students[2:6]
+# for i, name in enumerate(selected_students):
+#     print(f"{i} : {name}")
+
+# selected_students[2]=enroll_students[7]
+
+# for i, name in enumerate(selected_students):
+#     print(f"{i} : {name}")
+
+
+# enroll_students.append("Aoun")
+# for student in enroll_students:
+#     print(student)
+
+# enroll_students.insert(1,"Ghulam")
+# print(enroll_students)
+
+
+# new_enroll_students=["Ayesha","Asma","Hira"]
+
+# enroll_students.extend(new_enroll_students)
+
+# print(enroll_students)
+
+# enroll_students.remove("Ayesha")
+# print(enroll_students)
+
+# enroll_students.pop(1)
+
+# print(enroll_students)
+
+# del enroll_students[1:4]
+
+# print(enroll_students)
+
+
+list_number=[5,8,3,6,8,2,1]
+
+print(list_number)
+
+new_list_number=sorted(list_number)
+print(new_list_number)
+
+list_number.sort(reverse=True)
+
+print(list_number)
+
+two_added_list=[number+2 for number in list_number]
+
+print(two_added_list)
